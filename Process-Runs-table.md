@@ -2,10 +2,4 @@ The process runs table stores process runs identified uniquely by a run id and h
 
 This is the structure of the Process runs table:
 
-Column	        Data type	Constraint	Comment
-RUN_ID	        INTEGER	        PRIMARY KEY	Process run id
-PROCESS_NAME	VARCHAR2		        Process name
-RUN_STATUS	INTEGER		                Run status: 0 = running, 1 = successful, 2 = failed
-RUN_START	TIMESTAMP		        Run start time
-RUN_END	        TIMESTAMP		        Run end time
-
+<img width="743" alt="image" src="https://user-images.githubusercontent.com/11984161/175115322-067beb76-dc28-4647-87e5-501bdd65ec16.png">
