@@ -5,6 +5,7 @@ This is the structure of the application locks table:
 <img width="742" alt="image" src="https://user-images.githubusercontent.com/11984161/175115571-9807e02e-c0f2-4eef-8f02-c65b86a55cdf.png">
 
 
+
 The three types of locks handled by the framework are:
 
 Shared (S) – used for reading; shared locks can be acquired when other shared or write exclusive locks already exist on the resource; cannot be acquired when a full exclusive lock already exists on the resource.
