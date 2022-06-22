@@ -1,1 +1,0 @@
-The process runs table stores process runs identified uniquely by a run id and having as attributes start time, end time and a run status that can be running, completed successfully or failed. 
