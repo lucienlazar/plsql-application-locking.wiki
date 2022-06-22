@@ -1,1 +1,0 @@
-The processing package has two procedures: start process that starts a process with status running and end process that completes a process run and updates its status to successful or failed.
