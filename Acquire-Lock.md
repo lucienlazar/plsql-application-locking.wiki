@@ -1,6 +1,6 @@
 In this section we will see how we start two process runs and how we set different application locks on two tables for these two processes.
 
-We will see how only one process can set a write exclusive application lock on a table at a time to write in it and how two processes can set shared application locks on the same table at the same time to read from it. 
+We will see how only one process can set a write exclusive application lock on a table at a time to write in it and how two parallel processes can set shared application locks on the same table at the same time to read from it. 
 
 ## Step 1: start process run P1
 
