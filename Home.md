@@ -1,8 +1,8 @@
-## PL/SQL Application Locking Framework
+# PL/SQL Application Locking Framework
 
 PL/SQL Application Locking is a core PL/SQL framework that implements logical locking of objects at application level for applications that use Oracle databases. 
 
-## Objects
+# Objects
 
 The framework consists in two tables: process runs and application locks and two packages: processing and application locking. You can read more technical details about the objects in the <a href="https://github.com/lucienlazar/plsql-application-locking/wiki/Objects">objects page</a> on wiki and in the sections below.
 
@@ -22,7 +22,7 @@ The <a href="https://github.com/lucienlazar/plsql-application-locking/wiki/Proce
 
 The <a href="https://github.com/lucienlazar/plsql-application-locking/wiki/Application-locking-package">application locking package</a> contains the logic of the framework encapsulated in four procedures: acquire lock that adds a logical lock to a certain object by a certain run id, respecting an <a href="https://github.com/lucienlazar/plsql-application-locking/wiki/Acquire-Lock-Algorithm">algorithm</a> that allows upgrading certain lock modes, release locks that deletes the locks at the end of a process, get locks that lists the locks on a certain object and release orphan locks that deletes orphan locks on a certain resource left by completed process runs.
 
-## Demo
+# Demo
 
 The demo contains multiple flows of using the PL/SQL Application Locking framework. You can read more technical details about the flows in the <a href="https://github.com/lucienlazar/plsql-application-locking/wiki/Demo">demo page</a> on wiki and in the sections below.
 
