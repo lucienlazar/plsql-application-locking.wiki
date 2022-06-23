@@ -7,8 +7,11 @@ Procedure acquire_lock tries to acquire a certain type of lock on a certain reso
 
 ### Parameters
 pi_resource_name in varchar2 – name of the resource on which the lock will be set
+
 pi_lock_mode in integer – lock mode: 1 = shared, 2 = write exclusive, 3 = full exclusive
+
 pi_run_id in integer – internal id of the process run that sets the lock
+
 po_lock_id out integer – internal id of the generated lock 
 
 ### Call example
@@ -24,7 +27,9 @@ Procedure release_locks_for_run deletes the locks for a certain process run id. 
 
 ### Parameters
 pi_run_id in integer – internal id of the process run that set the locks
+
 po_released_locks out integer – number of deleted locks
+
 po_remaining_locks out integer – number of remaining locks
 
 ### Call example
@@ -37,6 +42,7 @@ Procedure get_locks_on_resource returns a list of application locks for a certai
 
 ### Parameters
 pi_resource_name in varchar2 – name of the resource to be checked for locks
+
 po_locks out sys_refcursor – list of locks containing columns:  lock id, lock mode, run id and run status.
 
 ### Call example
@@ -49,7 +55,9 @@ Procedure release_orphan_locks_on_resource deletes the locks left by completed p
 
 ### Parameters
 pi_resource_name in varchar2 – name of the resource to be checked for locks
+
 po_released_locks out integer – number of locks that were removed
+
 po_remaining_locks out integer – number of locks that remained.
 
 ### Call example
