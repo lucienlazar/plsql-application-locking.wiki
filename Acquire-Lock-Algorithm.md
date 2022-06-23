@@ -1,4 +1,4 @@
-## The three types of locks handled by the framework
+# The three types of locks handled by the framework
 
 ### Shared (S) 
 used for reading; 
@@ -19,6 +19,6 @@ strictly exclusive;
 
 can be acquired only when no other locks exist on the resource.
 
-## The acquire lock possibilities
+# The acquire lock possibilities
 
 <img width="738" alt="image" src="https://user-images.githubusercontent.com/11984161/175116096-72c64f2e-9f5e-49cb-ade3-ab58b569a6db.png">
