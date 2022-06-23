@@ -2,7 +2,7 @@ In this section we will see how we start two process runs and how we set differe
 
 We will see how only one process can set a write exclusive application lock on a table at a time to write in it and how two parallel processes can set shared application locks on the same table at the same time to read from it. 
 
-## Step 1: start process run P1
+# Step 1: start process run P1
 
 We start process P1 using the procedure start_process in package processing.
 
@@ -12,7 +12,7 @@ A new record was inserted in the process runs table with run id 1, process name 
 
 <img width="574" alt="image" src="https://user-images.githubusercontent.com/11984161/175311258-e0c78818-a461-4bc0-9954-3f42599cb54a.png">
 
-## Step 2: process run P1 acquires WX lock on resource T1
+# Step 2: process run P1 acquires WX lock on resource T1
 
 We set a write exclusive application lock on table T1 with run id 1 for process run P1 using the procedure acquire_lock in package application_locking. 
 
@@ -22,7 +22,7 @@ A new record was inserted in the applications locks table with lock id 1 on tabl
 
 <img width="354" alt="image" src="https://user-images.githubusercontent.com/11984161/175312196-e18b6ed9-ea35-4ac2-8362-b6ff57da985c.png">
 
-## Step 3: process run P1 acquires S lock on resource T2
+# Step 3: process run P1 acquires S lock on resource T2
 
 We set a shared application lock on table T2 for process run P1 using the procedure acquire_lock in package application_locking. 
 
@@ -32,7 +32,7 @@ A new record was inserted in the applications locks table with lock id 2 on tabl
 
 <img width="354" alt="image" src="https://user-images.githubusercontent.com/11984161/175313182-b48ae9b6-2d09-44dd-89be-004c3f5b1706.png">
 
-## Step 4: start process run P2
+# Step 4: start process run P2
 
 We start process P2 using the procedure start_process in package processing.
 
@@ -42,7 +42,7 @@ A new record was inserted in the process runs table with run id 2, process name 
 
 <img width="578" alt="image" src="https://user-images.githubusercontent.com/11984161/175313710-ba6a93aa-216e-49df-bd69-46e0ec395c11.png">
 
-## Step 5: process run P2 acquires S lock on resource T2
+# Step 5: process run P2 acquires S lock on resource T2
 
 We set a shared application lock on table T2 for process run P2 using the procedure acquire_lock in package application_locking. 
 
