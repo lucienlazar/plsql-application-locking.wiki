@@ -2,7 +2,7 @@ The application locks table is the core of the framework and stores the logical 
 
 ## Structure of the application locks table
 
-<img width="742" alt="image" src="https://user-images.githubusercontent.com/11984161/175115571-9807e02e-c0f2-4eef-8f02-c65b86a55cdf.png">
+<img width="596" alt="image" src="https://user-images.githubusercontent.com/11984161/175310467-1cb71b15-7a07-4788-80a0-f8b4259a54cc.png">
 
 
 
