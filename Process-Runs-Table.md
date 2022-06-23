@@ -2,4 +2,4 @@ The process runs table stores process runs identified uniquely by a run id and h
 
 ## Structure of the process runs table
 
-<img width="743" alt="image" src="https://user-images.githubusercontent.com/11984161/175115322-067beb76-dc28-4647-87e5-501bdd65ec16.png">
+<img width="831" alt="image" src="https://user-images.githubusercontent.com/11984161/175309798-4c7acc00-735a-4d56-ba03-94408f85a190.png">
