@@ -1,12 +1,12 @@
 The application locks table is the core of the framework and stores the logical locks set by the client. A lock is identified uniquely by a lock id, is set on a certain object, by a certain process run id and can have three modes: shared, write exclusive or full exclusive. 
 
-## Structure of the application locks table
+# Structure of the application locks table
 
 <img width="596" alt="image" src="https://user-images.githubusercontent.com/11984161/175310467-1cb71b15-7a07-4788-80a0-f8b4259a54cc.png">
 
 
 
-## The three types of locks handled by the framework are:
+# The three types of locks handled by the framework are:
 
 ### Shared (S) 
 used for reading; 
