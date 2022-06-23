@@ -18,6 +18,7 @@ Procedure end_process ends a process run by setting its status to successful or 
 
 ### Parameters
 pi_run_id in integer – run id of the process
+
 pi_run_status in integer – completion status of the process: 1 = successful or 2 = failed
 
 ### Call example
