@@ -2,7 +2,7 @@ In this section we will see how we start a third process run that needs to use a
 
 After failing to acquire a lock on the table already locked, the third process run will check the locks on that resource and release the orphan lock. After the orphan lock is released, the third process run will be able to acquire the lock on the table. 
 
-## Step 8: start process run P3
+# Step 8: start process run P3
 
 We start process P3 using the procedure start_process in package processing.
 
@@ -12,7 +12,7 @@ A new record was inserted in the process runs table with run id 3, process name 
 
 <img width="737" alt="image" src="https://user-images.githubusercontent.com/11984161/175319662-d1fa0fa8-02be-436c-8ea6-f2db5f924144.png">
 
-## Step 9: P3 tries to acquire FX lock on resource T2 but fails
+# Step 9: P3 tries to acquire FX lock on resource T2 but fails
 
 We attempt to set a full exclusive application lock on table T2 with run id 3 for process run P3 using the procedure acquire_lock in package application_locking but the output parameter v_lock_id is returned null, meaning that the attempt failed. 
 
@@ -22,7 +22,7 @@ No new record was inserted in the applications locks table because the acquire l
 
 <img width="350" alt="image" src="https://user-images.githubusercontent.com/11984161/175323674-fb347e06-b1c1-4a88-88c4-bcc74a4d120e.png">
 
-## Step 10: P3 checks the locks on resource T2
+# Step 10: P3 checks the locks on resource T2
 
 We check the existing application locks on table T2 using the procedure get_locks_on_resource in package application_locking. 
 
@@ -32,7 +32,7 @@ There is a record in the applications locks table with lock id 2 on table T2 of 
 
 <img width="350" alt="image" src="https://user-images.githubusercontent.com/11984161/175324385-e7957d48-652a-4287-8462-bef2f24c34de.png">
 
-## Step 11: P3 releases the orphan lock on resource T2
+# Step 11: P3 releases the orphan lock on resource T2
 
 We release the orphan locks on table T2 using the procedure release_orphan_locks_on_resource in package processing.
 
