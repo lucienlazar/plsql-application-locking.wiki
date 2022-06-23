@@ -1,4 +1,4 @@
-In this section we will see how we complete the two process runs and how we set release the application locks for one of these two processes.
+In this section we will see how we complete the two process runs and how we release the application locks for one of these two processes.
 
 The first process will complete successfully and release its locks, while the second process will fail and will not release its locks, leaving orphan locks in the system. 
 
