@@ -1,6 +1,6 @@
 # PL/SQL Application Locking Framework
 
-PL/SQL Application Locking is a core PL/SQL framework that implements logical locking of objects at application level for applications that use Oracle databases. 
+PL/SQL Application Locking is a core PL/SQL framework that implements logical locking of objects at application level for applications that use Oracle databases. It can be translated for Microsoft, Postgres or other databases.
 
 # Objects
 
