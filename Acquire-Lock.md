@@ -2,6 +2,8 @@ In this section we will see how we start two process runs and how we set differe
 
 We will see how only one process can set a write exclusive application lock on a table at a time to write in it and how two parallel processes can set shared application locks on the same table at the same time to read from it. 
 
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/11984161/178126164-5b59bb13-c43e-45a9-9e76-4292f82a42f1.png">
+
 # Step 1: start process run P1
 
 We start process P1 using the procedure start_process in package processing.
