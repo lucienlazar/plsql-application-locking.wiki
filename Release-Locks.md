@@ -2,6 +2,8 @@ In this section we will see how we complete the two process runs and how we rele
 
 The first process will complete successfully and release its locks, while the second process will fail and will not release its locks, leaving orphan locks in the system. 
 
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/11984161/178126152-992bc405-e519-43ba-9421-d14c20100bb1.png">
+
 # Step 6: complete process run P1 successfully and release its locks
 
 We complete process P1 using the procedure end_process in package processing with status completed successfully (1).
