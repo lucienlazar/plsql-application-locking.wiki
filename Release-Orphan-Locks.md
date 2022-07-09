@@ -2,6 +2,8 @@ In this section we will see how we start a third process run that needs to use a
 
 After failing to acquire a lock on the table already locked, the third process run will check the locks on that resource and release the orphan lock. After the orphan lock is released, the third process run will be able to acquire the lock on the table. 
 
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/11984161/178126132-d77d6db6-e0aa-417b-b996-830240a4843b.png">
+
 # Step 8: start process run P3
 
 We start process P3 using the procedure start_process in package processing.
